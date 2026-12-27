@@ -1,0 +1,103 @@
+name: "📄 投稿资料 / 上传 PDF"
+description: 补充一份新的回忆卷、知识点整理、复习重点或往年试卷（可直接上传 PDF / DOCX）
+title: "[投稿] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **感谢投稿！** 填好下面的信息并上传文件即可，整理上线后你的 GitHub 昵称会出现在 Issue 记录里。
+        提交前请确认资料里没有不便公开的个人信息（如学号、姓名、联系方式）。
+
+  - type: dropdown
+    id: course
+    attributes:
+      label: 所属课程
+      description: 选择这份资料对应的课程
+      options:
+        - "操作系统"
+        - "计算机组成原理与体系结构"
+        - "编译原理"
+        - "离散数学"
+        - "数字逻辑"
+        - "数据库系统概论"
+        - "计算机网络"
+        - "计算机网络安全"
+        - "密码学与安全协议"
+        - "信息安全数学基础"
+        - "网络应用架构设计与开发"
+        - "软件工程"
+        - "数据结构"
+        - "算法设计与分析"
+        - "人工智能导论"
+        - "高性能云计算"
+        - "C++程序设计（一）"
+        - "C++程序设计（二）"
+        - "Java 程序设计"
+        - "嵌入式系统"
+        - "计算机科学概论"
+        - "电路与电子技术"
+        - "信号处理与通信基础"
+        - "大学物理（一）"
+        - "大学物理（二）"
+        - "工科数学分析（一）"
+        - "工科数学分析（二）"
+        - "线性代数与解析几何"
+        - "概率论与数理统计"
+        - "其他课程（请在「资料名称」里注明课程全名）"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 资料类型
+      options:
+        - 回忆卷
+        - 知识点整理 / 复习重点
+        - 往年试卷
+        - 其他
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: 资料名称
+      description: 会作为资料卡片标题，建议带上学年学期
+      placeholder: "例：2024-2025 第一学期回忆卷 / 第 9 讲知识点整理"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 内容简介
+      description: 一两句话说明来源、题型或覆盖的章节，会显示在资料卡片上
+      placeholder: "例：2025-2026 第一学期期末回忆卷，单选 10 道 + 简答 4 道 + 编程题，附答题思路。"
+    validations:
+      required: true
+
+  - type: upload
+    id: files
+    attributes:
+      label: 上传资料文件
+      description: 把 PDF（或 DOCX）直接拖到这里，或点击选择文件。单个文件 ≤ 25 MB，可拖入多个。如果只有笔记照片，可以先合成一个 PDF 再上传。
+    validations:
+      required: true
+      accept: ".pdf,.docx"
+
+  - type: input
+    id: contact
+    attributes:
+      label: 署名 / 补充说明（可选）
+      description: 想用的署名，或其他需要告诉整理者的话（会公开展示在 Issue 里，敏感内容请勿填写）
+      placeholder: "例：匿名 / 2023 级某同学"
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我确认这份资料不含个人隐私或不便公开的内容，并同意整理后公开在资料库中供同学复习使用
+          required: true

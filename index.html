@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-palette="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>华工计院 · 课程考试资料库</title>
+  <meta name="description" content="华南理工大学计算机学院课程考试资料库：历年期末试卷、回忆卷、知识点整理与复习重点，支持在线预览与下载。">
+  <meta name="theme-color" content="#EAF3FC">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('scut-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+        var p = localStorage.getItem('scut-palette');
+        if (p !== 'amber' && p !== 'blue' && p !== 'purple') p = 'blue';
+        document.documentElement.dataset.palette = p;
+      } catch (e) { /* 忽略隐私模式下的存储异常 */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=20261227z">
+</head>
+<body>
+
+  <!-- 图标库 -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#courses">跳到课程资料</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="华工计院资料库，回到页面顶部">
+        <span class="brand-mark" aria-hidden="true">资</span>
+        <span class="brand-text">
+          <strong>华工计院资料库</strong>
+          <small>SCUT CS · EXAM ARCHIVE</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#courses">课程资料</a>
+        <a href="#about">使用说明</a>
+      </nav>
+      <div class="header-actions">
+        <div class="palette-switch" id="paletteSwitch" role="radiogroup" aria-label="配色选择">
+          <button class="palette-dot" type="button" role="radio" aria-checked="false" data-palette="amber" aria-label="黄色配色" title="黄色配色"><span></span></button>
+          <button class="palette-dot" type="button" role="radio" aria-checked="true" data-palette="blue" aria-label="蓝色配色" title="蓝色配色"><span></span></button>
+          <button class="palette-dot" type="button" role="radio" aria-checked="false" data-palette="purple" aria-label="紫色配色" title="紫色配色"><span></span></button>
+        </div>
+        <a class="icon-btn" id="repoLink" href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener" aria-label="GitHub 仓库" title="GitHub 仓库">
+          <svg class="ico ico--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+        </a>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
+          <svg class="ico ico-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="ico ico-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">华南理工大学 · 计算机科学与工程学院</p>
+        <h1 class="hero-title">
+          课程考试
+          <span class="title-row">
+            <span class="accent">资料库</span>
+            <span class="seal" aria-hidden="true">计院<br>资料</span>
+          </span>
+        </h1>
+        <p class="hero-lead" id="heroLead">
+          把各门课程的复习资料收进同一间资料室：回忆卷、知识点、复习重点与历年真题，全部整理成可在线预览的格式，点开即读，也可以一键下载离线复习。
+        </p>
+
+        <div class="hero-search" role="search">
+          <svg class="ico search-ico" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input id="searchInput" type="search" placeholder="搜索课程、知识点或资料名，例如：银行家算法、Snort、UML" aria-label="搜索资料" autocomplete="off" spellcheck="false">
+          <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
+            <svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        </div>
+
+        <p class="search-hint" id="searchHint" aria-live="polite" hidden>
+          <span id="searchHintText"></span>
+          <button class="search-hint-go" id="searchHintGo" type="button" hidden>查看结果 ↓</button>
+        </p>
+
+        <div class="hero-stats" id="heroStats" role="group" aria-label="资料库统计"></div>
+      </div>
+
+      <aside class="hero-card" aria-label="资料目录">
+        <div class="catalog-shadow" aria-hidden="true"></div>
+        <div class="catalog">
+          <div class="catalog-head">
+            <span class="catalog-title">目 录</span>
+            <span class="catalog-tag">CONTENTS · 2026</span>
+          </div>
+          <ol class="catalog-list" id="catalogList"></ol>
+          <div class="catalog-foot">
+            <span id="catalogFootLeft"></span>
+            <span id="catalogFootRight"></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <!-- 课程资料 -->
+    <section class="browse container" id="courses" aria-labelledby="browseTitle">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Browse</p>
+          <h2 class="section-title" id="browseTitle">按课程浏览</h2>
+        </div>
+        <p class="section-note">点击卡片即可在线预览，也可直接下载 PDF 离线复习。</p>
+      </div>
+
+      <div class="filters">
+        <div class="filter-row">
+          <span class="filter-label">课程</span>
+          <div class="chips" id="courseChips" role="group" aria-label="按课程筛选"></div>
+        </div>
+      </div>
+
+      <p class="result-line" id="resultLine" aria-live="polite"></p>
+
+      <div id="courseList"></div>
+
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg class="ico"><use href="#i-search"></use></svg>
+        </div>
+        <h3>没有找到相关资料</h3>
+        <p id="emptyHint">换个关键词试试，或者清除筛选条件查看全部资料。</p>
+        <button class="btn btn-primary" id="resetFilters" type="button">清除全部筛选</button>
+      </div>
+    </section>
+
+    <!-- 使用说明 -->
+    <section class="about-wrap container" id="about" aria-labelledby="aboutTitle">
+      <div class="about">
+        <div class="about-intro">
+          <p class="section-kicker">About</p>
+          <h2 class="section-title" id="aboutTitle">关于这个资料库</h2>
+          <p class="about-lead">
+            🌸 华南理工大学（SCUT）计算机科学与工程学院期末考试资料库：收录来自同学的回忆卷、C12 群聊文件及包打听等渠道的复习资料，共 29 门课程、214 份资料，完全开源、持续更新（最近更新：2026-12-27）。欢迎提 PR，共建更好的仓库！
+          </p>
+          <div class="about-actions">
+            <a class="about-repo" id="aboutRepo" href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener">
+              <svg class="ico ico--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+              <span>在 GitHub 查看源码与资料清单</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a class="about-star" id="aboutStar" href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener" aria-label="去 GitHub 给这个仓库点个 Star" title="去 GitHub 给这个仓库点个 Star">
+              <svg class="ico ico--fill" aria-hidden="true"><use href="#i-star"></use></svg>
+              <span>Star 支持</span>
+            </a>
+          </div>
+        </div>
+        <ol class="guide">
+          <li>
+            <span class="guide-no">01</span>
+            <div>
+              <h3>在线预览，不占空间</h3>
+              <p>所有资料都提供 PDF 在线预览（Word / PPT 已转换为 PDF，原始文件可另行下载）。点击卡片即可在浏览器里直接翻页阅读，也支持新窗口打开与复制分享链接。</p>
+            </div>
+          </li>
+          <li>
+            <span class="guide-no">02</span>
+            <div>
+              <h3>离线下载，方便打印</h3>
+              <p>每份资料都提供 PDF 下载；Word / PPT 资料另附 DOCX / DOC / PPTX 原始文件，方便按需编辑或打印。</p>
+            </div>
+          </li>
+          <li>
+            <span class="guide-no">03</span>
+            <div>
+              <h3>投稿资料 · 提问纠错</h3>
+              <p>发现遗漏、错误，想补充新的课程资料？点下面的按钮到 GitHub 提交即可：<strong>投稿资料</strong>表单里可以直接把 PDF 拖进去上传（单个 ≤ 25 MB），也可以提问或指出页面问题。需要登录 GitHub 账号。</p>
+              <div class="guide-actions">
+                <a class="guide-btn guide-btn--solid" href="https://github.com/ZJR-FZD/scut-cs-exam/issues/new?template=submit-material.yml" target="_blank" rel="noopener">
+                  <svg class="ico" aria-hidden="true"><use href="#i-upload"></use></svg>
+                  <span>投稿资料 / 上传 PDF</span>
+                </a>
+                <a class="guide-btn" href="https://github.com/ZJR-FZD/scut-cs-exam/issues/new?template=question.yml" target="_blank" rel="noopener">
+                  <svg class="ico" aria-hidden="true"><use href="#i-external"></use></svg>
+                  <span>提问 / 纠错反馈</span>
+                </a>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-motto">祝考试顺利，门门满绩。</p>
+        <p class="footer-sub">华工计院 · 课程考试资料库</p>
+      </div>
+      <div class="footer-meta">
+        <span>最近更新 <time id="updatedAt" datetime="2026-12-18">2026-12-18</time></span>
+        <span>整理与托管 <a href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener">ZJR-FZD @ GitHub</a></span>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+    <div class="container footer-fine">
+      资料为个人整理，仅供复习参考；请以任课教师课件与学院官方通知为准。 · Hosted on GitHub Pages
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <!-- PDF 预览器 -->
+  <div class="viewer" id="viewer" hidden>
+    <div class="viewer-backdrop" data-close></div>
+    <div class="viewer-panel" role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+      <header class="viewer-bar">
+        <button class="viewer-back" type="button" data-close aria-label="关闭预览并返回">
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+          <span>返回</span>
+        </button>
+        <div class="viewer-info">
+          <span class="viewer-course" id="viewerCourse"></span>
+          <h2 class="viewer-title" id="viewerTitle"></h2>
+        </div>
+        <div class="viewer-actions">
+          <span class="viewer-count" id="viewerCount"></span>
+          <button class="icon-btn" id="viewerPrev" type="button" aria-label="上一份资料" title="上一份资料（←）">
+            <svg class="ico" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+          </button>
+          <button class="icon-btn" id="viewerNext" type="button" aria-label="下一份资料" title="下一份资料（→）">
+            <svg class="ico" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button class="icon-btn hide-sm" id="viewerCopy" type="button" aria-label="复制当前资料链接" title="复制链接">
+            <svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>
+          </button>
+          <a class="btn btn-ghost btn-sm hide-sm" id="viewerOpen" href="#" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-external"></use></svg>
+            <span>新窗口</span>
+          </a>
+          <a class="btn btn-primary btn-sm" id="viewerDownload" href="#" download>
+            <svg class="ico" aria-hidden="true"><use href="#i-download"></use></svg>
+            <span>下载</span>
+          </a>
+          <button class="icon-btn" id="viewerClose" type="button" data-close aria-label="关闭预览（Esc）" title="关闭（Esc）">
+            <svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+      </header>
+      <div class="viewer-stage">
+        <div class="viewer-loading" id="viewerLoading">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="viewerLoadingText">正在载入 PDF…</span>
+        </div>
+        <iframe id="viewerFrame" title="PDF 在线预览"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本站需要启用 JavaScript 才能浏览与预览资料。</div>
+  </noscript>
+
+  <script src="data/materials.js?v=20261227z"></script>
+  <script src="js/app.js?v=20261227z"></script>
+</body>
+</html>

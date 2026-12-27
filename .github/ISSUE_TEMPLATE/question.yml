@@ -1,0 +1,79 @@
+name: "❓ 提问 / 纠错反馈"
+description: 反馈资料错误、网站问题，或咨询课程复习问题、提出建议
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        资料均为同学回忆与个人整理，欢迎指出错误、补充遗漏，也欢迎提问。
+        截图或文件可以直接粘贴 / 拖进下面的「详细描述」框。
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 反馈类型
+      options:
+        - 资料内容有误 / 不全
+        - 网站使用问题（打不开、显示异常等）
+        - 复习问题咨询
+        - 建议新增课程 / 新功能
+      default: 0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: course
+    attributes:
+      label: 涉及课程
+      description: 选择问题或反馈涉及的课程
+      options:
+        - "通用 / 网站本身"
+        - "操作系统"
+        - "计算机组成原理与体系结构"
+        - "编译原理"
+        - "离散数学"
+        - "数字逻辑"
+        - "数据库系统概论"
+        - "计算机网络"
+        - "计算机网络安全"
+        - "密码学与安全协议"
+        - "信息安全数学基础"
+        - "网络应用架构设计与开发"
+        - "软件工程"
+        - "数据结构"
+        - "算法设计与分析"
+        - "人工智能导论"
+        - "高性能云计算"
+        - "C++程序设计（一）"
+        - "C++程序设计（二）"
+        - "Java 程序设计"
+        - "嵌入式系统"
+        - "计算机科学概论"
+        - "电路与电子技术"
+        - "信号处理与通信基础"
+        - "大学物理（一）"
+        - "大学物理（二）"
+        - "工科数学分析（一）"
+        - "工科数学分析（二）"
+        - "线性代数与解析几何"
+        - "概率论与数理统计"
+        - "其他课程（请在「详细描述」里注明课程名）"
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详细描述
+      description: 哪份资料、哪一页、哪里有问题，或你想问什么，尽量具体一点
+      placeholder: "例：《操作系统 · 回忆卷及重点整理》第 3 页计算题第 2 问的答案…"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过已有 Issue，确认不是重复反馈；内容不含个人隐私
+          required: true
