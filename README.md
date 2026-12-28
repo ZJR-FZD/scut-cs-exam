@@ -1,9 +1,9 @@
 # 📚 华工计院 · 课程考试资料库
 
 ![课程](https://img.shields.io/badge/%E8%AF%BE%E7%A8%8B-29%20%E9%97%A8-2A72C6?style=flat-square&labelColor=0B1726)
-![资料](https://img.shields.io/badge/%E8%B5%84%E6%96%99-214%20%E4%BB%BD-3F8AE0?style=flat-square&labelColor=0B1726)
+![资料](https://img.shields.io/badge/%E8%B5%84%E6%96%99-216%20%E4%BB%BD-3F8AE0?style=flat-square&labelColor=0B1726)
 ![原件](https://img.shields.io/badge/%E5%8E%9F%E4%BB%B6-63%20%E4%BB%BD-3A86D8?style=flat-square&labelColor=0B1726)
-![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-27-256B41?style=flat-square&labelColor=0B1726)
+![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-28-256B41?style=flat-square&labelColor=0B1726)
 [![Stars](https://img.shields.io/github/stars/ZJR-FZD/scut-cs-exam?style=flat-square&label=Stars&labelColor=0B1726&color=2A72C6)](https://github.com/ZJR-FZD/scut-cs-exam/stargazers)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-%E5%9C%A8%E7%BA%BF%E8%AE%BF%E9%97%AE-2A72C6?style=for-the-badge&labelColor=0B1726&logo=githubpages&logoColor=white)](https://zjr-fzd.github.io/scut-cs-exam/)
 
@@ -13,7 +13,7 @@
 
 ## 📖 收录内容
 
-📊 共 **29** 门课程、**214** 份资料（含课件幻灯片）。往年试卷与配套参考答案已合并为同一份 PDF，部分课程页面附有 🎬 B 站配套网课推荐。
+📊 共 **29** 门课程、**216** 份资料（含课件幻灯片）。往年试卷与配套参考答案已合并为同一份 PDF，部分课程页面附有 🎬 B 站配套网课推荐。
 
 | 课程 | 资料 |
 | --- | --- |
@@ -35,7 +35,7 @@
 | ☁️ 高性能云计算 | 回忆卷及重点整理 |
 | 💻 C++程序设计（一） | 2005-2026 历年试卷及答案（C++I /（一）/（上）及各年基础卷）（共 17 份） |
 | 🧑‍💻 C++程序设计（二） | 2016-2025 历年试卷及答案（C++II /（二）及全英文卷）（共 7 份） |
-| ☕ Java 程序设计 | 复习题、全英文选择题题库、2024 年期末回忆版、2021 年复习大纲 |
+| ☕ Java 程序设计 | 2024-2025-1 学期 A/B 卷、复习题、全英文选择题题库、2024 年期末回忆版、2021 年复习大纲 |
 | 🔌 嵌入式系统 | A 卷、2024 级 B 卷回忆版、期末真题回忆版、复习 2025（2024 年复习大纲） |
 | 📘 计算机科学概论 | Foundations of Computer Science A 卷（2021-2022-1） |
 | ⚡ 电路与电子技术 | 2020-2021 / 2023-2024 A 卷、2022 级回忆版、电工学试卷二及答案 |

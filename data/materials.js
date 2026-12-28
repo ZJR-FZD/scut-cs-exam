@@ -1,12 +1,12 @@
 /*
- * 站点数据：课程与资料清单（共 29 门课程 / 214 份资料）
+ * 站点数据：课程与资料清单（共 29 门课程 / 216 份资料）
  * 新增资料时，把文件放进 assets/files/<课程>/ 后，在对应课程里加一条 material 即可。
  */
 window.SITE_DATA = {
   "meta": {
     "name": "华工计院 · 课程考试资料库",
     "school": "华南理工大学 · 计算机科学与工程学院",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "repo": "https://github.com/ZJR-FZD/scut-cs-exam",
     "owner": "ZJR-FZD"
   },
@@ -2097,6 +2097,30 @@ window.SITE_DATA = {
               "kind": "复习大纲"
             }
           ]
+        },
+        {
+          "id": "java-05",
+          "title": "2024-2025-1学期《Java 程序设计》A卷",
+          "badge": "往年试卷",
+          "cats": [
+            "exam"
+          ],
+          "bytes": 2990524,
+          "size": "2.9 MB",
+          "pdf": "assets/files/java/java-05.pdf",
+          "downloadName": "2024-2025-1学期《Java 程序设计》A卷.pdf"
+        },
+        {
+          "id": "java-06",
+          "title": "2024-2025-1学期《Java 程序设计》B卷",
+          "badge": "往年试卷",
+          "cats": [
+            "exam"
+          ],
+          "bytes": 2504895,
+          "size": "2.4 MB",
+          "pdf": "assets/files/java/java-06.pdf",
+          "downloadName": "2024-2025-1学期《Java 程序设计》B卷.pdf"
         }
       ],
       "keywords": [
