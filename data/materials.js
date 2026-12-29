@@ -1,12 +1,12 @@
 /*
- * 站点数据：课程与资料清单（共 29 门课程 / 216 份资料）
+ * 站点数据：课程与资料清单（共 29 门课程 / 218 份资料）
  * 新增资料时，把文件放进 assets/files/<课程>/ 后，在对应课程里加一条 material 即可。
  */
 window.SITE_DATA = {
   "meta": {
     "name": "华工计院 · 课程考试资料库",
     "school": "华南理工大学 · 计算机科学与工程学院",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "repo": "https://github.com/ZJR-FZD/scut-cs-exam",
     "owner": "ZJR-FZD"
   },
@@ -1001,6 +1001,27 @@ window.SITE_DATA = {
               "kind": "原卷"
             }
           ]
+        },
+        {
+          "id": "se-04",
+          "title": "2026-2027学年《软件工程》期末回忆版",
+          "badge": "回忆卷",
+          "cats": [
+            "recall"
+          ],
+          "pdf": "assets/files/se/se-04.pdf",
+          "downloadName": "2026-2027学年《软件工程》期末回忆版.pdf",
+          "convertedFrom": "DOCX",
+          "originals": [
+            {
+              "label": "DOCX",
+              "href": "assets/files/se/originals/se-04.docx",
+              "name": "2026-2027学年软件工程回忆版.docx",
+              "kind": "回忆版"
+            }
+          ],
+          "bytes": 71462,
+          "size": "70 KB"
         }
       ],
       "keywords": [
@@ -2379,6 +2400,18 @@ window.SITE_DATA = {
               "kind": "原卷"
             }
           ]
+        },
+        {
+          "id": "signal-02",
+          "title": "2026-2027学年《信号处理与通信基础》期末回忆版",
+          "badge": "回忆卷",
+          "cats": [
+            "recall"
+          ],
+          "bytes": 53402,
+          "size": "52 KB",
+          "pdf": "assets/files/signal/signal-02.pdf",
+          "downloadName": "2026-2027学年《信号处理与通信基础》期末回忆版.pdf"
         }
       ]
     },
