@@ -4,14 +4,11 @@
  *
  * 单一数据源：data/materials.js 里的 meta.updated 以及课程/资料清单。
  * 站点首页（「关于这个资料库」）会在页面加载时直接读取这些数据；
- * README 的徽章与文字、GitHub 仓库简介里的数字与日期由本脚本统一改写。
+ * README 的徽章与文字由本脚本统一改写（GitHub 仓库简介保持笼统表述，不写日期与数量）。
  *
  * 用法：
- *   node scripts/sync-meta.mjs             # 以 data/materials.js 为准，同步 README / GitHub 简介
- *   node scripts/sync-meta.mjs 2026-12-30  # 顺手把 meta.updated 改成指定日期，再同步其余位置
- *
- * 同步 GitHub 仓库简介需要先设置令牌环境变量：
- *   GITHUB_TOKEN=... node scripts/sync-meta.mjs
+ *   node scripts/sync-meta.mjs             # 以 data/materials.js 为准，同步 README
+ *   node scripts/sync-meta.mjs 2026-12-30  # 顺手把 meta.updated 改成指定日期，再同步 README
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -19,7 +16,6 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const REPO = "ZJR-FZD/scut-cs-exam";
 const DATA_FILE = path.join(ROOT, "data", "materials.js");
 const README_FILE = path.join(ROOT, "README.md");
 
@@ -106,42 +102,3 @@ readme = replaceOnce(
 );
 fs.writeFileSync(README_FILE, readme, "utf8");
 console.log("✓ README 已同步");
-
-// 4. 同步 GitHub 仓库简介（不可用变量，通过 API 改写）
-async function syncDescription() {
-  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
-  if (!token) {
-    console.log("• 跳过 GitHub 仓库简介：未设置 GITHUB_TOKEN（需要时可单独授权后同步）");
-    return;
-  }
-  const headers = {
-    Authorization: "Bearer " + token,
-    Accept: "application/vnd.github+json",
-    "User-Agent": "scut-cs-exam-sync-meta"
-  };
-  const res = await fetch(`https://api.github.com/repos/${REPO}`, { headers });
-  if (!res.ok) throw new Error(`读取仓库简介失败：HTTP ${res.status}`);
-  const repo = await res.json();
-  const oldDesc = repo.description || "";
-  let newDesc = oldDesc
-    .replace(/共 \d+ 门课程、\d+ 份资料/g, `共 ${courses} 门课程、${materials} 份资料`)
-    .replace(/最近更新：\d{4}-\d{2}-\d{2}/g, `最近更新：${updated}`)
-    .replace(/更新时间\s*\d{4}-\d{2}-\d{2}/g, `最近更新：${updated}`);
-  if (newDesc === oldDesc) {
-    console.log("• GitHub 仓库简介已是最新，无需改动");
-    return;
-  }
-  const patch = await fetch(`https://api.github.com/repos/${REPO}`, {
-    method: "PATCH",
-    headers: { ...headers, "Content-Type": "application/json" },
-    body: JSON.stringify({ description: newDesc })
-  });
-  if (!patch.ok) throw new Error(`更新仓库简介失败：HTTP ${patch.status}`);
-  console.log("✓ GitHub 仓库简介已同步：" + newDesc);
-}
-
-try {
-  await syncDescription();
-} catch (err) {
-  fail(err && err.message ? err.message : String(err));
-}
