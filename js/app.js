@@ -707,12 +707,19 @@
     $$("[id='repoLink'], #aboutRepo").forEach(function (a) {
       if (meta.repo) a.href = meta.repo;
     });
+    // 关于区块的统计数字统一从 SITE_DATA 实时计算，避免在 HTML 里重复维护
+    var aboutCourses = $("#aboutCourseCount");
+    if (aboutCourses) aboutCourses.textContent = String(totals.courses);
+    var aboutMaterials = $("#aboutMaterialCount");
+    if (aboutMaterials) aboutMaterials.textContent = String(totals.materials);
     if (meta.updated) {
       var time = $("#updatedAt");
       if (time) {
         time.textContent = meta.updated;
         time.setAttribute("datetime", meta.updated);
       }
+      var aboutUpdated = $("#aboutUpdated");
+      if (aboutUpdated) aboutUpdated.textContent = meta.updated;
     }
   }
 

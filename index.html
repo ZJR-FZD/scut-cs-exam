@@ -22,7 +22,7 @@
       } catch (e) { /* 忽略隐私模式下的存储异常 */ }
     })();
   </script>
-  <link rel="stylesheet" href="css/style.css?v=20261229a">
+  <link rel="stylesheet" href="css/style.css?v=20261229b">
 </head>
 <body>
 
@@ -169,7 +169,7 @@
           <p class="section-kicker">About</p>
           <h2 class="section-title" id="aboutTitle">关于这个资料库</h2>
           <p class="about-lead">
-            🌸 华南理工大学（SCUT）计算机科学与工程学院期末考试资料库：收录来自同学的回忆卷、C12 群聊文件及包打听等渠道的复习资料，共 29 门课程、218 份资料，完全开源、持续更新（最近更新：2026-12-29）。欢迎提 PR，共建更好的仓库！
+            🌸 华南理工大学（SCUT）计算机科学与工程学院期末考试资料库：收录来自同学的回忆卷、C12 群聊文件及包打听等渠道的复习资料，共 <span id="aboutCourseCount"></span> 门课程、<span id="aboutMaterialCount"></span> 份资料，完全开源、持续更新（最近更新：<span id="aboutUpdated"></span>）。欢迎提 PR，共建更好的仓库！
           </p>
           <div class="about-actions">
             <a class="about-repo" id="aboutRepo" href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener">
@@ -227,7 +227,7 @@
         <p class="footer-sub">华工计院 · 课程考试资料库</p>
       </div>
       <div class="footer-meta">
-        <span>最近更新 <time id="updatedAt" datetime="2026-12-18">2026-12-18</time></span>
+        <span>最近更新 <time id="updatedAt"></time></span>
         <span>整理与托管 <a href="https://github.com/ZJR-FZD/scut-cs-exam" target="_blank" rel="noopener">ZJR-FZD @ GitHub</a></span>
         <a href="#top">回到顶部 ↑</a>
       </div>
@@ -294,7 +294,7 @@
     <div class="noscript">本站需要启用 JavaScript 才能浏览与预览资料。</div>
   </noscript>
 
-  <script src="data/materials.js?v=20261229a"></script>
-  <script src="js/app.js?v=20261229a"></script>
+  <script src="data/materials.js?v=20261229b"></script>
+  <script src="js/app.js?v=20261229b"></script>
 </body>
 </html>
